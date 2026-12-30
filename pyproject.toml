@@ -1,0 +1,23 @@
+[project]
+name = "figure-check"
+version = "0.1.0"
+description = "Check that every figure in an AI-written report can be found in its sources, in English and Arabic."
+readme = "README.md"
+authors = [{ name = "Malek Sobhy", email = "208188155+loka0001@users.noreply.github.com" }]
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/figure_check"]
